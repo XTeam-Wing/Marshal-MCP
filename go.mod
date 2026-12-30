@@ -1,17 +1,17 @@
 module marshal-mcp
 
-go 1.21
+go 1.22
 
 toolchain go1.23.2
 
 require (
 	github.com/ThinkInAIXYZ/go-mcp v0.1.9
-	github.com/gorilla/mux v1.8.0
+	github.com/projectdiscovery/gologger v1.1.53
 	gopkg.in/yaml.v2 v2.4.0
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.6 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/bytedance/sonic v1.13.2 // indirect
 	github.com/bytedance/sonic/loader v0.2.4 // indirect
 	github.com/cloudwego/base64x v0.1.5 // indirect
@@ -29,7 +29,6 @@ require (
 	github.com/nwaples/rardecode v1.1.3 // indirect
 	github.com/orcaman/concurrent-map/v2 v2.0.1 // indirect
 	github.com/pierrec/lz4/v4 v4.1.2 // indirect
-	github.com/projectdiscovery/gologger v1.1.53 // indirect
 	github.com/projectdiscovery/utils v0.4.17 // indirect
 	github.com/tidwall/gjson v1.18.0 // indirect
 	github.com/tidwall/match v1.1.1 // indirect
